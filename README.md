@@ -737,7 +737,7 @@ Where both implementations are available, MATLAB and Python will use:
 
 ## Reference-versus-Firmware Verification
 
-Fixed-point C/C++ implementations will be checked against floating-point reference outputs using:
+Fixed-point C implementations will be checked against floating-point reference outputs using:
 
 - sample-level comparison;
 - tolerance-based tests;
