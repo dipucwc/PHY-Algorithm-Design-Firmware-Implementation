@@ -11,7 +11,7 @@
 
 This repository presents an ongoing engineering portfolio focused on **wireless PHY/modem algorithm design, link-level simulation, algorithm verification, and algorithm-to-firmware implementation**.
 
-The repository demonstrates the complete development path from mathematical modeling and floating-point simulation to implementation-oriented C/C++ design:
+The repository demonstrates the complete development path from mathematical modeling and floating-point simulation to implementation-oriented C design:
 
 ```text
 Wireless-System Requirement
